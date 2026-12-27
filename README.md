@@ -23,3 +23,5 @@ cargo build --release -p ds1-launcher
 python tools\build_apworld.py
 ```
 *(Build `ds1-core` before `ds1-launcher` — `ds1_core.dll` is embedded via `include_bytes!`.)*
+
+<sub>*Made with the use of AI tools*</sub>
