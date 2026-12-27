@@ -6,8 +6,8 @@ Live-hook Archipelago randomizer for **Darksiders Warmastered Edition** (Steam x
 
 ## Quick Start
 1. Download `ds1-launcher.exe` and `darksiders1.apworld` from **Releases**, and put `darksiders1.apworld` in Archipelago's `custom_worlds/` folder.
-2. Run `ds1-launcher.exe` *(fully self-contained — `dinput8.dll`, banner, icon, and chime are embedded)*, generate a player YAML in **CREATE PLAYER YAML**, and generate your seed in Archipelago.
-3. Click **Install Proxy** (writes managed `dinput8.dll` + `.ds1_ap_proxy`; refuses to overwrite foreign DLLs).
+2. Run `ds1-launcher.exe`, generate a player YAML in **CREATE PLAYER YAML**, and generate your seed in Archipelago.
+3. Click **Install Proxy** (writes managed `dinput8.dll` + `.ds1_ap_proxy`).
 4. Click **Launch Game**, load a save, wait for `Core: Online`, then **Connect AP**.
 
 ## Features
